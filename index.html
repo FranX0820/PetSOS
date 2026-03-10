@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="shortcut icon" href="icon.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetSOS</title>
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <header>
+      <a href="#" class="logo">PetSOS<span>.</span></a>
+      <ul class="navigation">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Find Vet</a></li>
+        <li><a href="#causes">Vet Shop</a></li>
+        <li><a href="#alert">Pet Care</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </header>
+    <section class="banner" id="home">
+      <div class="content">
+        <h2>PetSOS</h2>
+        <p><b>Help the Helpless</b></p>
+        <a href="#emergency" class="btn" onclick="alert('Calling Vet Emergency...')">Report an Emergency</a>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="row">
+        <div class="col50">
+          <b><h2 class="titleText"><span>WELCOME TO PetSOS!</span></h2></b>
+          <a href="#emergency" class="btn" onclick="findVet()">Search Veterinary Doctor</a>
+      </div>
+          <br />
+          <br />
+          
+            <div class="content">
+              
+              
+
+            </div>
+          
+        </div>
+        
+      </div>
+    </section>
+    <section class="causes" id="causes">
+      <div class="title">
+        <h2 class="titleText"><span>V</span>et Shop</h2>
+        <br>
+        
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+      </div>
+      <div class="content">
+        <div class="box">
+          <div class="imgBx">
+            <img src="cloth.jpg" />
+          </div>
+          <div class="text">
+            <h3>Puppy Funky Clothes</h3>
+            <h3>$18.2</h3>
+          </div>
+        </div>
+        <div class="box">
+          <div class="imgBx">
+            <img src="food.jpg" />
+          </div>
+          <div class="text">
+            <h3>Dofo Dog Food</h3>
+            <h3>$5.0</h3>
+          </div>
+        </div>
+        <div class="box">
+          <div class="imgBx">
+            <img src="toy.jpg" />
+          </div>
+          <div class="text">
+            <h3>Pet Toys</h3>
+            <h3>$11.8</h3>
+          </div>
+        </div>
+        
+        <div class="box">
+          <div class="imgBx">
+            <img src="bag.jpg" />
+          </div>
+          <div class="text">
+            <h3>Travel Friendly Pet Bag</h3>
+            <h3>$9.5</h3>
+          </div>
+        </div>
+      </div>
+      <div class="title">
+        <a href="#causes" class="btn">Shop more...</a>
+      </div>  
+    </section>
+    <section class="alert" id="alert">
+      <div class="title">
+        <h2 class="titleText"><span>G</span>rooming services</h2>
+        <br>
+        <p><i>We provide the best quality of grooming services.</i></p>
+      </div>
+      <div class="content">
+        <div class="box">
+          <div class="imgBx">
+            <img src="bath.jpg">
+          </div>
+          <div class="text">
+            <h3>Pet Bath</h3>
+          </div>
+        </div>
+        <div class="box">
+          <div class="imgBx">
+            <img src="nail.jpg">
+          </div>
+          <div class="text">
+            <h3>Nail Cutting</h3>
+          </div>
+        </div>
+        <div class="box">
+          <div class="imgBx">
+            <img src="haircut.jpg">
+          </div>
+          <div class="text">
+            <h3>Hair cutting</h3>
+          </div>
+        </div>
+        <div class="title">
+        <a href="#alert" class="btn">Many more...</a>
+      </div>  
+      </div>
+    </section>
+    <section>
+      <section class="contact" id="contact">
+      <div class="title white">
+        <h2 class="titleText"><span>C</span>ontact Us</h2>
+        <br>
+        <p style="color: #222;
+background-color: rgba(255,255,255,0.7);
+padding: 8px 12px;
+border-radius: 5px;"><i>We help the speechless.<br>Contact us to join our initiative... </i></p>
+      </div>
+      <div class="contactForm">
+        <h3>Send Messages</h3>
+        <div class="inputBox">
+            <input type="text" placeholder="Name">
+        </div>
+        <div class="inputBox">
+            <input type="text" placeholder="Email">
+        </div>
+        <div class="inputBox">
+            <textarea placeholder="Name"></textarea>
+        </div>
+        <div class="inputBox">
+            <input type="submit" value="Send">
+        </div>
+      </div>
+    </section>
+    <script type="text/javascript">
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        header.classList.toggle("sticky", window.scrollY > 0);
+      });
+    </script>
+  </body>
+</html>
