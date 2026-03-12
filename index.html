@@ -50,7 +50,7 @@
         <h2 class="titleText"><span>V</span>et Shop</h2>
         <br>
         
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        <p>Discover high-quality food, toys, and accessories to keep your pets healthy, happy, and active.<br>Our Vet Shop offers trusted products recommended by veterinarians for your beloved companions.</p>
       </div>
       <div class="content">
         <div class="box">
@@ -156,6 +156,19 @@ border-radius: 5px;"><i>We help the speechless.<br>Contact us to join our initia
             <input type="submit" value="Send">
         </div>
       </div>
+      <!-- PetSOS Chatbot -->
+<div id="chatbot-container">
+  <div id="chatbot-header">PetSOS Emergency Bot</div>
+
+  <div id="chatbot-messages"></div>
+
+  <div id="chatbot-input">
+    <input type="text" id="userInput" placeholder="Ask about pet emergency..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<button id="chatbot-toggle" onclick="toggleChatbot()">💬</button>
     </section>
     <script type="text/javascript">
       window.addEventListener("scroll", function () {
